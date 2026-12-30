@@ -1,28 +1,24 @@
-import TechShop  from "./AnimalCard.jsx";
-import {useState} from "react";
+import Header from "./Components/HomePage/Header/Header.jsx";
+import Hero from "./Components/HomePage/Hero/Hero.jsx";
+import FlightDeals from "./Components/HomePage/FlightDeals/FlightDeals.jsx";
+import {BrowserRouter,Routes,Route} from "react-router-dom";
+import FlightPage from "./Components/HomePage/FlightPage/FlightPage.jsx";
+import PassengerInformation from "./Components/HomePage/PassengerInformation/PassengerInformation.jsx"
+
 function App() {
-    const phones = [
-        { model: "iPhone", price: 1200 },
-        { model: "Samsung", price: 900 },
-        { model: "Xiaomi", price: 500 },
-        { model: "Nokia", price: 200 }
-    ];
-    const [search, setSearch] = useState("");
-    const filteredPhones = phones.filter(phone  => {
-        return phone.model.toLowerCase().includes(search.toLowerCase());
-    })
-    return(
-        <div>
-            <input type="text" value= { search} onChange ={(e)=>
-            setSearch(e.target.value)}/>
-            {filteredPhones.map(phone => (
-                <TechShop
-                    key={phone.model}
-                    name ={phone.model}
-                    price = {phone.price}
-                />
-            ))}
+    return (
+        <div className="App">
+            <BrowserRouter>
+                <Routes>
+                    <Route path="/" element={<> <Header/> <Hero/> </>} />
+                    <Route  path="/flights" element={<> <Header/> <FlightPage/>  </>}/>
+                    <Route path ="/passenger-information" element={<><Header/> <PassengerInformation/>   </>}/>
+
+                </Routes>
+            </BrowserRouter>
+
         </div>
     )
 }
-export default App;
+
+export default App

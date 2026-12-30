@@ -1,0 +1,112 @@
+@use "./variables" as *;
+.selected-flight-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+
+  &__flights {
+    border: #E9E8FC 1px solid;
+    border-radius: 0.8rem;
+  }
+
+  &__header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    min-height: 0;
+    padding: 1.2rem;
+  }
+
+  &__header + &__header {
+    position: relative;
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 100%;
+      left: 3%;
+      right: 3%;
+      height: 0.1rem;
+      background-color: #E9E8FC;
+      z-index: 1;
+    }
+
+  }
+
+  &__airline {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+
+    img {
+      width: 3rem;
+      height: 3rem;
+      object-fit: contain;
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    p {
+      color: $gray-400;
+    }
+  }
+
+  &__details {
+    span {
+      color: $gray-400;
+    }
+  }
+
+  &__footer {
+    margin-top: 1rem;
+    width: 60%;
+    margin-left: auto;
+  }
+
+  &__price-row {
+    display: grid;
+    grid-template-columns: 1fr 7rem;
+    column-gap: 2rem;
+
+    p:first-child {
+      text-align: right;
+    }
+
+    p:last-child {
+      text-align: right;
+    }
+
+    p {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+  }
+
+  &__btn {
+    display: flex;
+    margin-top: 1rem;
+    justify-content: flex-end;
+
+    button {
+      border-radius: 0.3rem;
+      background-color: #605dec;
+      font-size: 1.25rem;
+      color: #fff;
+      padding: 1rem;
+      border: white 1px solid;
+      transition: 0.5s;
+
+      &:hover {
+        background-color: white;
+        color: $primary-color;
+        cursor: pointer;
+        border: $primary-color 1px solid;
+      }
+    }
+  }
+}

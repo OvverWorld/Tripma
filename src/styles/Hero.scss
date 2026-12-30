@@ -1,0 +1,25 @@
+@use "./variables" as *;
+.hero{
+  position: relative;
+  background-color: $true-white;
+  &__image{
+    position:relative;
+    display: flex;
+    justify-content: center;
+  }
+  &__title{
+    font-size: 7rem;
+    text-align: center;
+    color:$primary-color;
+
+  }
+  &__content{
+display: flex;
+    position: absolute;
+    top:10%;
+    left: 50%;
+    transform: translateX(-50%);
+    flex-direction: column;
+    gap: 3rem;
+  }
+}

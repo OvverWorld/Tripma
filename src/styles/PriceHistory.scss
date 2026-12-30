@@ -1,0 +1,39 @@
+@use "./variables" as *;
+.price-history{
+margin-top: 1rem;
+  display: flex;
+  max-width: 52rem;
+  width: 81%;
+  gap: 1rem;
+  padding : 1.5rem;
+  border: 1px solid $gray-200;
+  border-radius: 1rem;
+  &__scale-value{
+display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    p{
+   color:  $gray-600;
+      position: relative;
+      &::after {
+        content: "";
+        position: absolute;
+
+       left: 170%;
+        top:51%;
+        transform: translateY(-70%);
+        width: calc(330px);
+        height: 2px;
+        background-color: #CBD4E6;
+        z-index: 0;
+      }
+    }
+  }
+  &__scale{
+    z-index: 1;
+    flex: 1;
+    min-width: 0;
+
+  }
+}

@@ -1,0 +1,57 @@
+@use "./variables" as *;
+.price-insights {
+  display: flex;
+  flex-direction: column;
+  max-width: 52rem;
+  width: 100%;
+  gap: 1rem;
+  h2{
+    font-weight: 500;
+    font-size: 1.3rem;
+    color: $gray-600;
+    span{
+      color: $gray-400;
+    }
+  }
+  &__table-wrapper {
+    border-radius: 1rem;
+
+    width: 80%;
+    overflow: hidden;
+    border: 1px solid $gray-200;
+  }
+  table{
+width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+tbody{
+tr{
+  &:last-child{
+td,th{
+  border-bottom: none;
+}
+  }
+}
+}
+
+    td,
+    th{
+      border-bottom: 1px solid $gray-200;
+      border-right: 1px solid $gray-200;
+      padding: 0.5rem;
+      text-align: center;
+      vertical-align: middle;
+      &:last-child{
+        border-right: none;
+      }
+
+    }
+    td{
+      color: $gray-600;
+    }
+    th{
+      color: $gray-700;
+    }
+
+  }
+}

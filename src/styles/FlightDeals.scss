@@ -1,0 +1,26 @@
+  .flight-deals {
+    padding-left: 3rem;
+    padding-right: 3rem;
+
+    &__cards {
+      padding-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+  align-items: stretch;
+      width: 100%;
+
+    }
+
+    &__card {
+      flex:  0 0 20rem;
+  border-radius: 0.5rem;
+      background-color: white;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+      img{
+        border-radius: 1rem;
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+    }
+  }
